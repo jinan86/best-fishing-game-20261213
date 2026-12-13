@@ -1,8 +1,8 @@
 # Duskline — One More Cast
 
 ![competition](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
-![rank](https://make.fun/badge/jinan86/best-fishing-game-20261213/rank.svg)
-![reward](https://make.fun/badge/jinan86/best-fishing-game-20261213/reward.svg)
+![rank](https://make.fun/badge/best-fishing-game-20261213-1200/jinan86/best-fishing-game-20261213/rank.svg)
+![reward](https://make.fun/badge/best-fishing-game-20261213-1200/jinan86/best-fishing-game-20261213/reward.svg)
 
 Entry for [Make the best fishing game](https://make.fun/c/best-fishing-game-20261213-1200) on make.fun.
 
